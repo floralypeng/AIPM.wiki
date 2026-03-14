@@ -1,6 +1,7 @@
 Welcome to the AIPM wiki! Below is my notes on AI Hypercomputer Infrastructure.
 
 Source: AI Infrastructure: Introduction to AI Hypercomputer, Coursera. This course has helped me a lot, I highly recommend it.
+Note: this is a course by Google, so there is a lot of ads embedded for Google Cloud. However, I've abstracted those to the best I can so we can get a bare bone version of AI hypercomputer infra. Enjoy!
 
 1. AI Hypercomputer Architecture\
 AI Hypercomputer is a supercomputing system that is optimized to support your artificial intelligence (AI) and machine learning (ML) workloads. It's an integrated system of performance-optimized hardware, open software, ML frameworks, and flexible consumption models.
@@ -41,4 +42,32 @@ Top layer: Consumption models (workload scheduler, CUD, Spot)\
 >>> Committed use discounts (CUDs): for predictable, steady-state workloads; could provide big savings (30-55%).\
 >>> Guaranteed consumption: guaranteed resource availability, reservations can be made for specific machine types and zones.
 
-2. 
+2.  The primary workloads where AI Hypercomputer can help are:
+> Training AI at large scale
+> Serving AI models at large scale
+> Building AI applications with open frameworks
+
+3. Deployment options
+<img width="679" height="192" alt="image" src="https://github.com/user-attachments/assets/6b95eb43-34ab-4a53-bac7-19235a80e78c" />
+> Direct Model (e.g., Google Compute Engine, GCE): most hands on and manual end of the spectrum. This self-managed route directly interacts with the fundamental compute resources, like Cloud TPU or Cloud GPU virtual machines.
+>> When: absolute, granular control is paramount for highly specific or experimental needs.
+>> Time to production: long
+>> Control: highest, self-managed
+>> Expertise: highest infrastructure engineering required
+
+> Foundational approach with Google Kubernetes Engine (GKE): utilizes Google Kubernetes Engine (GKE) as a unified, cloud-native platform optimized for AI/ML training and serving.
+>> When: organizations with Kubernetes expertise needing a balance of control and automation for large-scale distributed training or complex inference pipelines.
+>> Time to Prod: long
+>> Control: high, but GKE automates many underlying infrastructure tasks.
+>> Expertise: deep Kubernetes and GKE knowledge
+
+> Open frameworks integrated via Toolkits: like SDKs in API integration, this method provides Cluster Toolkit, a modular, Terraform-based toolkit designed to deploy repeatable, turnkey HPC, and AI/ML environments following Google Cloud best practices. 
+>> Time to Prod: medium
+>> Control: considerable control and leverages open-source tooling but reduces some of the manual configuration burden
+>> Expertise: middle-ground for teams wanting best-practice architectures without designing every piece themselves
+
+> Fully managed approach using Vertex AI and Cloud Run: most automated and light-touched way
+>> When to choose: excellent for teams prioritizing speed, ease of use, and leveraging a fully integrated MLOps platform.
+>> Time: shortest
+>> Control: less granular control, less customization
+>> Expertise: lowers the barrier to entry, accelerates time-to-value, and reduces the need for deep infrastructure expertise.
