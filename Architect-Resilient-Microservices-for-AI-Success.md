@@ -1,6 +1,8 @@
+Source: [Architect Resilient Microservices for AI Success](https://www.coursera.org/learn/architect-resilient-microservices-for-ai-success/home/welcome) on Coursera.
+
 AI systems have more fragile dependencies than normal software because they connect data pipelines, models, and user feedback loops over time. A failure today (e.g., bad data, stale features) can silently degrade model performance days or weeks later.
 
-To manage this complexity:
+To manage this complexity, we need to conduct dependency mapping across the AI infrastructure.
 
 1. Map dependencies in 3 dimensions
 * Service  → Service: APIs between microservices (auth → feature store → model inference).
