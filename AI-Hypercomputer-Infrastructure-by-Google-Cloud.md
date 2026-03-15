@@ -23,7 +23,7 @@ Top layer: Consumption models (workload scheduler, CUD, Spot)\
 >>>> Block: raw, fast-access chunks (e.g., SAN, HDDs) for high-performance applications like databases.\
 >>>> File: organizes data hierarchically into folders (e.g., NAS) for shared, intuitive file management. \
 >>>> Object: manages data as flat, flexible units with rich metadata (e.g., cloud storage), offering massive, cost-effective scalability for unstructured data
->>> Caching is important to improve throughput (conversion for technical processing) and latency (response time) 
+>>> Caching is important to improve throughput (tokens per second, or requests per second) and latency (response time) 
 
 >> Networking
 >>> Google Cloud employs advanced network technologies, such as the Jupiter network fabric and optical circuit switching (OCS), to create highly scalable data center networks
